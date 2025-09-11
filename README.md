@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Kamil
-- 👀 I’m interested in programming / backend
-- 🌱 I’m currently learning Python / matplotlib / Pygal / API 
+- 👀 I’m interested in programming / trading / gym / sport
+- 🌱 I’m currently learning HTML / CSS / JavaScript
 - 📫 How to reach me: kamilkalemba6@gmail.com
 
