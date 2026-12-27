@@ -1,6 +1,6 @@
 ### Hi there, I'm Kamil 👋
 
-I'm an aspiring web developer documenting my journey from scratch through [The Odin Project](https://www.theodinproject.com/).
+I'm an aspiring full stack developer documenting my journey from scratch through [The Odin Project](https://www.theodinproject.com/).
 
 - 🌱 **Currently learning:** React & modern JavaScript
 - 🏋️ **Outside of coding:** gym and sports
